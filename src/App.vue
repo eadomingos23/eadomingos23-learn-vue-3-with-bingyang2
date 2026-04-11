@@ -9,6 +9,8 @@
 
   <hr />
 
+
+
   <!-- using $event special variable to access native DOM event -->
   <p>An input field where the user can ONLY enter numbers:</p>
   <input type="text" @keydown="handleInput($event)" />
@@ -80,6 +82,7 @@ function handleInput(event) {
     event.preventDefault()
   }
 }
+
 
 function fun1() {
   console.log('mouse over div')
