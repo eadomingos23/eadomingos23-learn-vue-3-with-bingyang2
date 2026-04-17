@@ -23,5 +23,6 @@ let message = ref('Hello, v-if!')
 
 let showAnswer = ref(false)
 </script>
+<style lang="scss" scoped>
 
 <style scoped></style>
